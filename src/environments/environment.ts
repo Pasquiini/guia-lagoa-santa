@@ -1,0 +1,5 @@
+export const environment = {
+production: false,
+supabaseUrl: 'https://rstmljnedpbbjusklnth.supabase.co',
+supabaseAnonKey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJzdG1sam5lZHBiYmp1c2tsbnRoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjAzNTAxODksImV4cCI6MjA3NTkyNjE4OX0.LdhQmWJgDu2lDYKa2EVeVt6V2DGJzjl2wDNBbm7vN7s'
+};
